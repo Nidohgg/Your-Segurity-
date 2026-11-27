@@ -1,5 +1,5 @@
 body {
-    background-color: #0e0d0d;
+    background-color: #333333;
     min-height: 100vh;
     margin: 0;
     display: flex;
@@ -10,4 +10,24 @@ body {
 main {
     text-align: center;
     color: #fff;
+}
+
+.circulo1 {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background-color: #201F1F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circulo2 {
+    width: 450px;
+    height: 450px;
+    border-radius: 50%;
+    background-color: #4A4646;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
